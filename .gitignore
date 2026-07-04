@@ -1,0 +1,6 @@
+/goserve
+goserve
+*.exe
+*.test
+*.out
+.DS_Store
